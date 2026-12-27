@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vedant Dandge 👋
 
-<!--
-**dandgevedant5-cell/dandgevedant5-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Engineer | AI/ML Enthusiast | Full-Stack Developer
 
-Here are some ideas to get you started:
+🎓 Third-year Electronics & Telecommunication Engineering student.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently learning Data Structures & Algorithms with Java.
+
+🌐 Exploring Full-Stack Web Development.
+
+🤖 Interested in Artificial Intelligence and Machine Learning.
+
+🚀 Passionate about building real-world projects and solving problems through technology.
+
+### 🛠️ Tech Stack
+
+- **Languages:** Java, HTML, CSS
+- **Currently Exploring:** JavaScript, AI/ML
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+- **SignFlow AI** – Hand gesture recognition using Computer Vision.
+- **Personal Portfolio** – My personal website and developer journey.
+
+### 📫 Connect With Me
+
+- LinkedIn: linkedin.com/in/vedant-dandge-481058319
+- Portfolio: vedantdandge-theta.vercel.app
+- GitHub: https://github.com/dandgevedant5-cell
+---
+
+*Building, learning and improving every day.*

@@ -52,7 +52,6 @@ Building. Learning. Creating. Improving. 🚀
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=dandgedevant5-cell&theme=tokyonight&hide_border=true" />
 
 </div>
 

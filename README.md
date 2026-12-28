@@ -43,17 +43,51 @@
 - AI / Machine Learning
 
 
-## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🤟 SignFlow AI | Hand gesture recognition using Computer Vision. |
-| 🌐 Personal Portfolio | My personal website and developer journey. |
-| 🛡️ PRIVA | Exploring privacy-aware on-device visual perception. |
+<h2 align="center">🚀 Featured Projects</h2>
 
-## 📊 GitHub Statistics
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+<h3 align="center">🤟 SignFlow AI</h3>
+
+<p align="center">
+Computer Vision | Python | MediaPipe | OpenCV
+</p>
+
+<p>
+A hand gesture recognition project that detects gestures using webcam-based hand tracking.
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ PRIVA</h3>
+
+<p align="center">
+AI | Privacy | On-device Visual Perception
+</p>
+
+<p>
+A project exploring privacy-aware screen understanding and sensitive information protection for browser agents.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<h3>🌐 Personal Portfolio</h3>
+
+Personal website showcasing my developer journey, skills and projects.
+
+</td>
+</tr>
+</table>
+
 
 
 

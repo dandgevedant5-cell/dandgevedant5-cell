@@ -16,27 +16,32 @@
 
 </div>
 
+<h2 align="left">👨‍💻 About Me</h2>
 
-## 👋 About Me
+<img align="right" width="280" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-- 🎓 Third-year Electronics & Telecommunication Engineering student.
-- 💻 Learning Data Structures & Algorithms with Java.
-- 🌐 Exploring Full-Stack Web Development.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🚀 Passionate about building practical projects and solving real-world problems.
+- 🎓 Third-year ENTC Engineering student.
+- 💻 Learning Java and Data Structures & Algorithms.
+- 🌐 Exploring Full-Stack Web Development in Java.
+- 🤖 AI-ML (Agentic AI ,Gen AI) AI orchestrator.
+- 🚀 Building projects that solve real-world problems.
+- 🎯 Working towards becoming a Software Engineer.
 
-## 🛠️ Tech Stack
+<br clear="right"/>
 
-<p>
+<h2 align="left">🛠️ Tech Stack</h2>
+
+<div align="left">
   <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode" />
-</p>
+</div>
 
-## 📚 Currently Learning
+<h3>📖 Currently Learning</h3>
 
-- Data Structures & Algorithms
-- Java Programming
-- Web Development
-- AI & Machine Learning
+- Data Structures & Algorithms (Java)
+- JavaScript
+- Full-Stack Development
+- AI / Machine Learning
+
 
 ## 🚀 Featured Projects
 
